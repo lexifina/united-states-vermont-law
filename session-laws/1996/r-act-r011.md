@@ -1,0 +1,17 @@
+# WEEKEND ADJOURNMENT/JANUARY 20, 1995
+
+Download
+this document in WordPerfect 6.1 format
+
+NO. R-11
+.
+JOINT RESOLUTION RELATING TO WEEKEND ADJOURNMENT.
+
+(J.R.S. 14)
+
+Offered by: Senator Webster of Orange County.
+
+Resolved by the Senate and House of Representatives
+:
+
+That when the two Houses adjourn on Friday, January 20, 1995, it be to meet again no later than Tuesday, January 24, 1995, at ten o'clock in the forenoon.
