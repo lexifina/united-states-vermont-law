@@ -1,0 +1,15 @@
+# ELECTION OF A SERGEANT AT ARMS, AN ADJUTANT AND INSPECTOR GE
+
+Download
+this document in WordPerfect 6.1 format
+
+NO. R-17. JOINT RESOLUTION PROVIDING FOR A JOINT ASSEMBLY FOR THE ELECTION OF A SERGEANT AT ARMS, AN ADJUTANT AND INSPECTOR GENERAL, AND THREE TRUSTEES OF THE UNIVERSITY OF VERMONT AND STATE AGRICULTURAL COLLEGE.
+
+(J.R.S. 21)
+
+Offered by: Senator Webster of Orange County.
+
+Resolved by the Senate and House of Representatives
+:
+
+That the two Houses meet in Joint Assembly on Thursday, February 16, 1995, at ten o'clock and thirty minutes in the forenoon to elect a Sergeant at Arms, an Adjutant and Inspector General, and three trustees of the University of Vermont and State Agricultural College. In case election of all such officers shall not be made on that day, the two Houses shall meet in Joint Assembly at ten o'clock and thirty minutes in the forenoon, on each succeeding day, Saturdays and Sundays excepted, and proceed in such election, until all such officers are elected.
