@@ -1,38 +1,86 @@
-# REDUCTION OF EDUCATION PROPERTY TAX RATES
+# THE VERMONT STATE COLLEGES COLLECTIVE BARGAINING AGREEMENT
 
-NO. 1. AN ACT RELATING TO REDUCTION
-OF EDUCATION PROPERTY TAX RATES.
+ACT NO. 1. AN ACT RELATING TO THE VERMONT STATE COLLEGES
+COLLECTIVE BARGAINING AGREEMENT.
 
-(H.61)
+(H.1)
 
-It is hereby enacted by the General Assembly of the State of
-Vermont:
+(SPECIAL SESSION)
 
-Sec. 1. FISCAL YEAR 2006 REDUCTION OF EDUCATION PROPERTY
+It is hereby enacted by the General
+Assembly of the State of Vermont:
 
-TAX RATES AND APPLICABLE PERCENTAGE
+Sec. 1. H.516 of the 2005 Session,
+the fiscal year 2006 Omnibus Appropriations Act, as passed by the House and
+Senate on June 4, 2005, is amended by striking Sec. 178a in its entirety and by
+inserting a new Sec. 178a to read:
 
-(a) For fiscal year 2006 only,
-the education property tax imposed under subsection 5402(a) of Title 32 shall
-be reduced from the rate of $1.59 and $1.10, and shall instead be at the
-following rates:
+Sec. 178a. VERMONT STATE COLLEGES;
+COLLECTIVE BARGAINING
 
-(1) the
-tax rate for nonresidential property shall be $1.51 per $100.00; and
+AGREEMENT
 
-(2) the
-tax rate for homestead property shall be $1.02 multiplied by the district
-spending adjustment for the municipality, per $100.00,
+(a) The last
+best offer of the Vermont State Colleges recommended to the General Assembly by
+the Vermont Labor Relations Board in accordance with 3 V.S.A. § 925(i) shall be
+the collective bargaining agreement for full-time faculty between the Vermont
+State Colleges and the Vermont State Colleges Faculty Federation.
 
-of equalized education property value as most recently
-determined under section 5405 of Title 32.
+(b) 3 V.S.A. §
+925(i) is amended to read:
 
-(b) For claims filed for fiscal
-year 2006 only,
-“applicable percentage” in subdivision 6066(a)(2) of
-Title 32 shall be reduced from 2.0 percent, and instead shall be 1.85 percent,
-multiplied by the fiscal year 2006 district spending adjustment for the municipality
-in which the homestead residence is located; but in no event shall the applicable
-percentage be less than 1.85 percent.
+(i) If
+the dispute remains unresolved 15 days after transmittal of findings and
+recommendations, each party shall submit as a single package its last best offer
+on all disputed issues to the board. Each party’s last best offer shall be
+certified as such to the board by the fact-finding panel. The board may hold
+hearings as it deems appropriate. Within 30 days of the certifications it
+shall select between the last best offers of the parties, considered in their
+entirety without amendment. In the case of the state of
+Vermont
 
-Approved: February 14, 2005
+or
+the
+Vermont
+state colleges
+,
+the
+board shall recommend its choice to the general assembly as the bargaining
+agreement which shall become effective subject to appropriations by the general
+assembly. The board shall determine the cost of the package selected and
+request the appropriation necessary to fund the recommendation. In the case of
+the
+University
+of
+Vermont
+
+or
+the
+Vermont
+
+State
+
+Colleges
+, the
+decision of the board shall be final and binding on each party. Nothing herein
+precludes the general assembly from enacting laws amending provisions of any
+collective bargaining agreement involving the state of
+Vermont
+
+or
+the
+Vermont
+
+state colleges
+arrived
+at under this section.
+
+(c) This
+subsection and subsection (a) of this section shall take effect from passage. Subsection
+(b) shall take effect
+July 1, 2005
+.
+
+Approved:
+June 22,
+2005
