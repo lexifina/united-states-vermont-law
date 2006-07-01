@@ -1,25 +1,21 @@
-# TO PROVIDE FOR A JOINT ASSEMBLY TO RECEIVE THE REPORT OF THE COMMITTEE APPOINTED TO CANVASS VOTES FOR STATE OFFICERS
+# RELATING TO FINAL ADJOURNMENT
 
-NO. R-2. JOINT RESOLUTION TO
-provide for a Joint
-Assembly to receive the report of the committee appointed to canvass votes for
-state officers
+NO. R-2.
+Joint resolution relating to final adjournment
 .
 
-(J.R.S.2)
+(J.R.S.1)
 
-Offered by: Senator Campbell of Windsor
+(SPECIAL
+SESSION)
+
+Offered by: Senator Welch of Windsor
 District.
 
 Resolved by the
 Senate and House of Representatives
 :
 
-That the two
-Houses meet in Joint Assembly on Thursday, January 6, 2005, at ten o'clock in
-the forenoon to receive the report of the Joint Canvassing Committee appointed
-to canvass votes for Governor, Lieutenant Governor, State Treasurer, Secretary
-of State, Auditor of Accounts, and Attorney General, and if it shall be
-declared by said Committee that there had been no election by the freemen of
-any of said state officers, then to proceed forthwith to elect such officers as
-have not been elected by the freemen.
+That the President
+of the Senate and the Speaker of the House of Representatives adjourn their
+respective Houses sine die on the 16th day of June, A.D. 2005.
