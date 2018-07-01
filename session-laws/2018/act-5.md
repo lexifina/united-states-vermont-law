@@ -1,145 +1,130 @@
-# An act relating to sexual exploitation of students
+# An act relating to freedom from compulsory collection of personal information
 
-No. 5 (Special Session) Page 1 of 6
-2018
+2017
 
-No. 5.  (Special Session)  An act relating to sexual exploitation of students.
-(S.3)
+No. 5.  An act relating to freedom from compulsory collection of personal
+information.
+(S.79)
 It is hereby enacted by the General Assembly of the State of Vermont:
-Sec. 1.  13 V.S.A. § 1386 is added to read:
-§ 1386.  EMPLOYMENT AGREEMENTS
-In accordance with 21 V.S.A. § 306, it is the policy of the State of Vermont
-that no confidential employment separation agreement shall inhibit the
-disclosure to prospective employers and responsible licensing entities of
-factual information about a prospective employee’s background that would
-lead a reasonable person to conclude that the prospective employee has
-engaged in conduct jeopardizing the safety of a vulnerable adult or minor.
-Sec. 2.  16 V.S.A. § 253 is amended to read:
-§ 253.  CONFIDENTIALITY OF RECORDS
-(a)  Criminal records and criminal record information received under this
-subchapter are designated confidential unless, under State or federal law or
-regulation, the record or information may be disclosed to specifically
-designated persons.
-(b)  The Secretary, a superintendent, or a headmaster may disclose criminal
-records and criminal record information received under this subchapter to a
-qualified entity upon request, provided that the qualified entity has signed a
-user agreement and received authorization from the subject of the record
-request.  As used in this section, “qualified entity” means an individual,
+Sec. 1.  FINDINGS AND LEGISLATIVE INTENT
+The General Assembly finds that:
+(1)  In Vermont, we celebrate the rich cultural heritage and diversity of
+our residents.
+(2)  All Vermont residents should be free from discrimination on the
+basis of their sex, sexual orientation, gender identity, marital status, race, color,
+religion, national origin, immigration status, age, or disability.
+(3)  Vermont must uphold the protection of religious freedom enshrined
+in the U.S. Constitution and the Vermont Constitution for all its people, and
+the State has a moral obligation to protect its residents from religious
+persecution.
+(4)  Article 3 of Chapter I of the Vermont Constitution prohibits any
+power from assuming any authority that interferes with or controls, in any
+manner, the rights of conscience in the free exercise of religious worship.
+(5)  Article 7 of Chapter I of the Vermont Constitution, also known as
+the Common Benefits Clause, provides that State benefits and protections are
+“for the common benefit, protection, and security of the people, nation, or
+community, and not for the particular emolument or advantage of any single
+person, family, or set of persons, who are a part only of that community.”
 
-No. 5 (Special Session) Page 2 of 6
-2018
+2017
 
-organization, or governmental body doing business in Vermont that has one or
-more individuals performing services for it within the State and that provides
-care or services to children, persons who are elders, or persons with disabilities
-as defined in 42 U.S.C. § 5119c.
-(c)  In accordance with 21 V.S.A. § 306, a board member, superintendent,
-or headmaster shall not enter into on behalf of a supervisory union, school
-district, or recognized or approved independent school a confidential
-employment separation agreement that inhibits the disclosure to prospective
-employers and responsible licensing entities of factual information about a
-prospective employee’s background that would lead a reasonable person to
-conclude that the prospective employee has engaged in conduct jeopardizing
-the safety of a minor.  Notwithstanding any provision of law to the contrary
-under 33 V.S.A. chapter 49, a board member, superintendent, or headmaster
-and employees of a supervisory union, school district, or recognized or
-approved independent school shall provide factually correct information
-concerning a former employee’s employment record with the supervisory
-union, school district, or recognized or approved independent school to a
-prospective employer of that individual if requested by the prospective
-employer.  Nothing in this subsection shall permit the disclosure of
-information that is prohibited from disclosure by subsection (b) of this section.
-Notwithstanding any provision of law to the contrary, a person shall not be
-subject to civil or criminal liability for disclosing information that is required
+(6)  Vermont residents have a right to privacy with respect to religious
+affiliation and an expectation that religious affiliation or identification shall not
+affect their residency in the State.
+(7)  Vermont residents are afforded the benefits and protections of law
+enforcement and public safety without regard to their sex, sexual orientation,
+gender identity, marital status, race, color, religion, national origin,
+immigration status, age, or disability.  Consequently, they have a reasonable
+expectation that government officials will not monitor them or otherwise single
+them out merely on the basis of these characteristics.   They likewise have a
+reasonable expectation that State and local government officials will not
+contribute to the creation or development of a registry based on the personally
+identifying information as defined in this act.  Indeed, Vermont residents have
+expressed grave concerns that the federal government seeks to create or
+develop such a registry, which would be contrary to Vermont and American
+values.  This act is intended to narrowly address those concerns without
+impeding Vermont residents’ enjoyment of other legal rights and benefits.
+(8)  Vermont State and local law enforcement work tirelessly to protect
+the rights and security of all Vermont residents afforded them under the
+Vermont and U.S. Constitutions.  Moreover, Vermont residents benefit from
+and are safer through the cooperative and mutually beneficial interaction
+between local, State, and federal law enforcement, including the U.S. Border
+Patrol.
 
-No. 5 (Special Session) Page 3 of 6
-2018
+2017
 
-by this section to be disclosed if the person was acting in good faith.  This
-immunity from liability shall not apply when the information supplied by a
-person is knowingly false or rendered with a malicious purpose.
-Sec. 3.  COMMITTEE FOR PROTECTING STUDENTS FROM SEXUAL
-             EXPLOITATION
-(a)  Creation.  There is created the Committee for Protecting Students from
-Sexual Exploitation.
-(b)  Membership.  The Committee shall be composed of the following 12
-members:
-(1)  the Attorney General or designee;
-(2)  the Secretary of Education or designee;
-(3)  the Executive Director of the Vermont School Boards Association or
-designee;
-(4)  the Executive Director of the Vermont Independent Schools
-Association or designee;
-(5)  the Executive Director of Vermont-National Educators Association
-or designee;
-(6)  the Executive Director of Child Abuse Vermont or designee;
-(7)  the Executive Director of the Vermont Network Against Domestic
-and Sexual Violence or designee;
-(8)  the Executive Director of the Department of State’s Attorneys and
-Sheriffs or designee;
+(9)  Vermont residents are more likely to engage with law enforcement
+and other officials by reporting emergencies, crimes, and acting as witnesses;
+to participate in economic activity; and to be engaged in civic life if they can
+be assured they will not be singled out on the basis of the personally
+identifying information as defined in this act.
+(10)  This act is not intended to interfere with the enforcement of
+Vermont’s public safety laws or efforts to prioritize immigration enforcement
+concerning individuals who pose a threat to Vermont’s public safety.
+(11)   The State of Vermont therefore has a substantial, sovereign interest
+in prohibiting State and local government officials from collecting or
+disclosing certain information to federal authorities for the purposes of
+registration of its residents based on the personally identifying information as
+defined in this act.  These prohibitions are not intended to interfere with
+Vermont residents’ rights to free and equal access to government benefits and
+protection or the collection or sharing of data necessary to provide such
+benefits and protections.
 
-No. 5 (Special Session) Page 4 of 6
-2018
+2017
 
-(9)  the Defender General or designee;
-(10)  the Commissioner for Children and Families or designee;
-(11)  the Executive Director of the Vermont Superintendents Association
-or designee; and
-(12)  a member appointed by the Northwest Unit of the Special
-Investigation Units with experience in investigating grooming behaviors.
-(c)  Powers and duties.  The Committee, in consultation with school
-personnel, shall recommend whether behaviors by an employee of, or
-contractor for, a public school or recognized or approved independent school
-designed to establish a romantic or sexual relationship with a child or a student,
-so-called “grooming behaviors,” should be unlawful under Vermont law, and,
-if the Committee recommends that grooming behaviors should be unlawful,
-shall include in its recommendation:
-(1)  how grooming behaviors should be defined;
-(2)  whether all students or children in a school environment should be
-covered;
-(3)  whether the behavior should result in a misdemeanor or a felony, and
-the related punishment; and
-(4)  the statute of limitations for bringing a related action.
-(d)  Assistance.  The Committee shall have the administrative, technical,
-and legal assistance of the Office of the Attorney General.
+Sec. 2.  20 V.S.A. chapter 207 is added to read:
+PART 12.  PERSONALLY IDENTIFYING INFORMATION
+CHAPTER 207.  PROTECTION OF PERSONALLY IDENTIFYING
+INFORMATION
+§ 4651.  PROHIBITED DISCLOSURE OF PERSONALLY IDENTIFYING
+   INFORMATION
+(a)  As used in this section:
+(1)  “Personally identifying information” means information concerning
+a person’s sex, sexual orientation, gender identity, marital status, race, color,
+religion, national origin, immigration status, age, or disability.
+(2)  “Public agency” has the same meaning as in 1 V.S.A. § 317 and
+shall include all officers, employees, agents, and independent contractors of the
+public agency.
+(b)  A public agency shall not:
+(1)  collect information regarding the religious beliefs, practices, or
+affiliation of any individual for the purpose of registration of an individual
+based on his or her religious beliefs, practices, or affiliations;
+(2)  knowingly disclose personally identifying information to any federal
+agency or official for the purpose of registration of an individual based on his
+or her personally identifying information; or
+(3)  use public agency money, facilities, property, equipment, or
+personnel to assist in creating or enforcing any federal government program for
 
-No. 5 (Special Session) Page 5 of 6
-2018
+2017
 
-(e)  Report.  On or before October 15, 2019, the Committee shall submit a
-written report to the House and Senate Committees on Education and on
-Judiciary with its findings and any recommendations.
-(f)  Meetings.
-(1)  The Office of the Attorney General or designee shall call the first
-meeting of the Committee to occur on or before July 15, 2018.
-(2)  The Committee shall select a chair from among its members at the
-first meeting.
-(3)  A majority of the membership shall constitute a quorum.
-(4)  The Committee shall cease to exist on October 16, 2019.
-Sec. 4.  21 V.S.A. § 306 is amended to read:
-§ 306.  PUBLIC POLICY OF THE STATE OF VERMONT; EMPLOYMENT
-            SEPARATION AGREEMENTS
-In support of the State’s fundamental interest in protecting the safety of
-minors and vulnerable adults, as defined in 33 V.S.A. § 6902, it is the policy of
-the State of Vermont that no confidential employment separation agreement
-shall inhibit the disclosure to prospective employers and responsible licensing
-entities of factual information about a prospective employee’s background that
-would lead a reasonable person to conclude that the prospective employee has
-engaged in conduct jeopardizing the safety of a minor or vulnerable adult.
-Any provision in an agreement entered into on or after the effective date of this
-section that attempts to do so is void and unenforceable.
+the registration of an individual based on his or her personally identifying
+information.
+(c)  Any section, term, or provision of an agreement in existence on the
+effective date of this section that conflicts with subsection (b) of this section
+shall be invalidated on that date to the extent of the conflict.
+(d)  Nothing in this section is intended to prohibit or impede any public
+agency from complying with the lawful requirements of 8 U.S.C. §§ 1373 and
+1644.  To the extent any State or local law enforcement policy or practice
+conflicts with the lawful requirements of 8 U.S.C. §§ 1373 and 1644, said
+policy or practice is, to the extent of such conflict, abolished.
+(e)  Nothing in this section is intended to prohibit or impede any public
+agency from disclosing or exchanging aggregated information that cannot be
+used to identify an individual with any other public agency or federal agency
+or official.
+§ 4652.  AUTHORIZATION TO ENTER INTO AGREEMENTS
+              PURSUANT TO 8 U.S.C. § 1357(g) AND 19 U.S.C. § 1401(i)
+(a)  Notwithstanding any other provision of law, only the Governor, in
+consultation with the Vermont Attorney General, is authorized to enter into,
+modify, or extend an agreement pursuant to 8 U.S.C. § 1357(g) or 19 U.S.C.
+§ 1401(i).
+(b)  Notwithstanding subsection (a) of this section, a State, county, or
+municipal law enforcement agency is authorized to enter into an agreement
 
-No. 5 (Special Session) Page 6 of 6
-2018
+2017
 
-Sec. 5.  MODEL POLICY ON ELECTRONIC COMMUNICATIONS
-On or before July 1, 2019, the Agency of Education, in collaboration with
-the Vermont School Boards’ Association and the Council of Independent
-Schools, shall develop a model policy on electronic communications between
-school employees and students designed to prevent exploitation of children.
-This policy shall be adopted by public schools and recognized and approved
-independent schools, as defined in 16 V.S.A. § 11, for the 2019–2020 school
-year and shall be maintained for future school years.
-Sec. 6.  EFFECTIVE DATE
+pursuant to 8 U.S.C. § 1357(g) or 19 U.S.C. § 1401(i) when necessary to
+address threats to the public safety or welfare of Vermont residents arising out
+of a declaration of a State or national emergency.
+Sec. 3.  EFFECTIVE DATE
 This act shall take effect on passage.
-Date Governor signed bill:  June 19, 2018
+Date Governor signed bill:  March 28, 2017
