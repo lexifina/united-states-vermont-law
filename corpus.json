@@ -1,0 +1,17 @@
+{
+  "corpus": "us/vermont/acts",
+  "path": "united-states/vermont/acts",
+  "name": "Vermont law: the constitution, the code, session laws, the administrative code, court rules and city codes",
+  "label": "Vermont law",
+  "language": "en",
+  "code": "US-VT",
+  "coverage": "5,849 dated versions of 29,110 files from 1961-05-09 to 2026-12-01: constitution 99 files; code 23,227 files; session laws 5,434 files, 2000-2026; administrative code 264 files; court rules 51 files; city codes (1 city) 35 files",
+  "history": "in-force",
+  "history_from": "1961-05-09",
+  "record_to": "2026-12-01",
+  "checked_on": "2026-12-01",
+  "in_force_trailer": "In-force",
+  "publisher": "Vermont General Assembly (Vermont Statutes Online)",
+  "future_branch": "future",
+  "record_note": "Publisher: Vermont General Assembly (Vermont Statutes Online). Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. 264 versions are secondary copies (official source blocked or without a free copy), each labelled."
+}
