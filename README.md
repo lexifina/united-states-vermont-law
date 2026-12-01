@@ -14,13 +14,13 @@ The Constitution of Vermont and the Vermont Statutes Annotated as a git reposito
 | Folder | Act | Versions | History |
 | --- | --- | ---: | --- |
 | `constitution/` | Constitution of the State of Vermont (98 articles and sections) | 1 | Oldest version available, "amended through March 31, 2021" |
-| `crimes/` | Title 13, Crimes and Criminal Procedure | 2 | First build: chapters 1, 11, 13, 23, 53, 55, 57 and 81; then the whole title |
-| `property/` | Title 27, Property | 2 | First build: chapters 1, 3 and 5; then the whole title |
-| `corporations/` | Title 11A, Business Corporations | 2 | First build: chapters 1, 2, 3, 6, 7 and 8; then the whole title |
-| `title-11c/` | Title 11C, Mutual Benefit Enterprises | 2 | As enacted by 2011 No. 84 (Adj. Sess.), effective 20 April 2012; current 2026 text |
-| `title-15c/` | Title 15C, Parentage Proceedings | 2 | As enacted by 2017 No. 162 (Adj. Sess.), effective 1 July 2018; current 2026 text |
-| `title-15b/` | Title 15B, Uniform Interstate Family Support Act | 2 | Chapters 11–19 as enacted by 2015 No. 16, effective 1 June 2015; current 2026 text |
-| `title-14a/` | Title 14A, Vermont Trust Code | 2 | As enacted by 2009 No. 20, effective 1 July 2009; current 2026 text |
+| `code/crimes/` | Title 13, Crimes and Criminal Procedure | 2 | First build: chapters 1, 11, 13, 23, 53, 55, 57 and 81; then the whole title |
+| `code/property/` | Title 27, Property | 2 | First build: chapters 1, 3 and 5; then the whole title |
+| `code/corporations/` | Title 11A, Business Corporations | 2 | First build: chapters 1, 2, 3, 6, 7 and 8; then the whole title |
+| `code/title-11c/` | Title 11C, Mutual Benefit Enterprises | 2 | As enacted by 2011 No. 84 (Adj. Sess.), effective 20 April 2012; current 2026 text |
+| `code/title-15c/` | Title 15C, Parentage Proceedings | 2 | As enacted by 2017 No. 162 (Adj. Sess.), effective 1 July 2018; current 2026 text |
+| `code/title-15b/` | Title 15B, Uniform Interstate Family Support Act | 2 | Chapters 11–19 as enacted by 2015 No. 16, effective 1 June 2015; current 2026 text |
+| `code/title-14a/` | Title 14A, Vermont Trust Code | 2 | As enacted by 2009 No. 20, effective 1 July 2009; current 2026 text |
 | `title-*/` | Every other title, one folder per title | 1 or more | Oldest version available, 2026 session; later versions on the days printed forms take effect |
 | `title-*-appendix/` | The appendices to Titles 3 (executive orders), 10, 16 and 24 (municipal charters) | 1 | Oldest version available, 2026 session |
 
