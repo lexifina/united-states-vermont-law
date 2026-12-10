@@ -118,11 +118,11 @@ Two parses of the same official response bytes produced identical draft corpus a
 
 ## What AI did and did not do
 
-The original source and build scripts were written by Claude Code under Lexifina's direction. The November 2026 text-correction parser and independent checks were written by GPT-6 under Lexifina's direction.
+The original source and build scripts were written by an AI model under Lexifina's direction. The November 2026 text-correction parser and independent checks were written by GPT-6 under Lexifina's direction.
 
 No model wrote, translated or corrected legal text. No model runs at build time. Every word of law in this repository comes from the official sources above.
 
 The original commit messages are written by `build.py` from the source data; labelled correction messages identify the reviewed text and date corrections.
 
 Model use at data-build time:
-- Claude Code wrote the fetch and parse scripts; it wrote or changed no legal text. The scripts are deterministic and run no model.
+- An AI model wrote the fetch and parse scripts; it wrote or changed no legal text. The scripts are deterministic and run no model.
